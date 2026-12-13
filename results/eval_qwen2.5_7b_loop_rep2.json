@@ -1,0 +1,2152 @@
+{
+ "000": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "005": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "009": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 8,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "011": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 7,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "014": {
+  "status": "ok",
+  "tests": 5,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "015": {
+  "status": "ok",
+  "tests": 7,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 1,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 1,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "018": {
+  "status": "ok",
+  "tests": 26,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 20,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 20,
+    "detected": true
+   }
+  }
+ },
+ "020": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "024": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "027": {
+  "status": "ok",
+  "tests": 13,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "031": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "032": {
+  "status": "ok",
+  "tests": 2,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "033": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "036": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "037": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "038": {
+  "status": "ok",
+  "tests": 2,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "039": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:45: error: integer number too large\n        assertEquals(7540113804746346429, solution.primeFib(25));\n                     ^\n1 error"
+ },
+ "040": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "11_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "12_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "13_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "043": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "046": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 7,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 1,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "048": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 10,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "049": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 11,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 10,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 10,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 11,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "059": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:36: error: integer number too large\n        assertEquals(6857, solution.largestPrimeFactor(600851475143));\n                                                       ^\n1 error"
+ },
+ "060": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 7,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "062": {
+  "status": "ok",
+  "tests": 7,
+  "pass_on_correct": 7,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "068": {
+  "status": "ok",
+  "tests": 22,
+  "pass_on_correct": 22,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 21,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 21,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "069": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 2,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 2,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 1,
+    "detected": true
+   }
+  }
+ },
+ "073": {
+  "status": "ok",
+  "tests": 12,
+  "pass_on_correct": 10,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 10,
+    "misguided": 2,
+    "detected": true
+   }
+  }
+ },
+ "075": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "Solution.java:15: error: Illegal static declaration in inner class IsPrime\n            public static boolean is_prime(int n) {\n                                  ^\n  modifier 'static' is only allowed in constant variable declarations\n1 error"
+ },
+ "080": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:8: error: illegal character: '`'\n```java\n^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n ^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n  ^\nSolutionTest.java:9: error: class, interface, or enum expected\nimport static org.junit.Assert.*;\n^\nSolutionTest.java:293: error: unclosed string literal\n        assertFalse(solution.isHappy(\"abbaaxyzzzzzzzzzzzzzzzzzzzz\n                                     ^\nSolutionTest.java:293: error: reached end of file while parsing\n        assertFalse(solution.isHappy(\"abbaaxyzzzzzzzzzzzzzzzzzzzz\n                          "
+ },
+ "082": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "085": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 4,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 1,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 1,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "087": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 11,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 11,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 11,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "094": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "096": {
+  "status": "ok",
+  "tests": 21,
+  "pass_on_correct": 16,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 1,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 1,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 1,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 14,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 13,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 14,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 14,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 12,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "098": {
+  "status": "ok",
+  "tests": 32,
+  "pass_on_correct": 15,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 2,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 2,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 8,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 15,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "100": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:27: error: reference to assertEquals is ambiguous\n        assertEquals(1, result.get(0));\n        ^\n  both method assertEquals(long,long) in Assert and method assertEquals(Object,Object) in Assert match\nSolutionTest.java:34: error: reference to assertEquals is ambiguous\n        assertEquals(3, result.get(0));\n        ^\n  both method assertEquals(long,long) in Assert and method assertEquals(Object,Object) in Assert match\nSolutionTest.java:35: error: reference to assertEquals is ambiguous\n        assertEquals(5, result.get(1));\n        ^\n  both method assertEquals(long,long) in"
+ },
+ "106": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:25: error: reference to assertEquals is ambiguous\n        assertEquals(1, result.get(0));\n        ^\n  both method assertEquals(long,long) in Assert and method assertEquals(Object,Object) in Assert match\nSolutionTest.java:26: error: reference to assertEquals is ambiguous\n        assertEquals(2, result.get(1));\n        ^\n  both method assertEquals(long,long) in Assert and method assertEquals(Object,Object) in Assert match\nSolutionTest.java:33: error: reference to assertEquals is ambiguous\n        assertEquals(1, result.get(0));\n        ^\n  both method assertEquals(long,long) in"
+ },
+ "107": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "109": {
+  "status": "ok",
+  "tests": 23,
+  "pass_on_correct": 10,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "121": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 3,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 1,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 1,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "126": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "129": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "11_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "12_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "13_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "14_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "130": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "132": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "139": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:45: error: integer number too large\n        assertEquals(2540166001209600, new Solution().specialFactorial(10));\n                     ^\n1 error"
+ },
+ "140": {
+  "status": "ok",
+  "tests": 13,
+  "pass_on_correct": 9,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "142": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "143": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "145": {
+  "status": "ok",
+  "tests": 14,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 1,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 1,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "147": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "14_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 1,
+    "detected": false
+   },
+   "15_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "16_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "17_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "18_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "19_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 1,
+    "detected": true
+   },
+   "20_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "150": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 9,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "152": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:20: error: cannot find symbol\n        assertArrayEquals(expected.stream().mapToInt(i -> i).toArray(), compare(game, guess).stream().mapToInt(i -> i).toArray());\n                                                                        ^\n  symbol:   method compare(List<Integer>,List<Integer>)\n  location: class SolutionTest\nSolutionTest.java:28: error: cannot find symbol\n        assertArrayEquals(expected.stream().mapToInt(i -> i).toArray(), compare(game, guess).stream().mapToInt(i -> i).toArray());\n                                                                        ^\n  symbo"
+ },
+ "154": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 1,
+    "detected": false
+   }
+  }
+ },
+ "160": {
+  "status": "ok",
+  "tests": 15,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 1,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 1,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "163": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:104: error: method testGenerateIntegersWithLowerBoundAtEight() is already defined in class SolutionTest\n    public void testGenerateIntegersWithLowerBoundAtEight() {\n                ^\nSolutionTest.java:24: error: reference to assertEquals is ambiguous\n        assertEquals(2, result.get(0));\n        ^\n  both method assertEquals(long,long) in Assert and method assertEquals(Object,Object) in Assert match\nSolutionTest.java:31: error: reference to assertEquals is ambiguous\n        assertEquals(2, result.get(0));\n        ^\n  both method assertEquals(long,long) in Assert and method "
+ }
+}

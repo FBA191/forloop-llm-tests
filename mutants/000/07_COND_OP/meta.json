@@ -1,0 +1,6 @@
+{
+ "category": "COND_OP",
+ "line": 14,
+ "original": "for (int j = i + 1; j < numbers.size(); j++) {",
+ "mutated": "for (int j = i + 1; j <= numbers.size(); j++) {"
+}

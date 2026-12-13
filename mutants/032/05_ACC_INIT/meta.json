@@ -1,0 +1,6 @@
+{
+ "category": "ACC_INIT",
+ "line": 10,
+ "original": "double result = 0;",
+ "mutated": "double result = 1;"
+}

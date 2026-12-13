@@ -1,0 +1,54 @@
+﻿Recorded 2026-12-11T23:49:30
+=== qwen2.5:7b
+  Model
+    architecture        qwen2          
+    parameters          7.6B           
+    context length      32768          
+    embedding length    3584           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+    tools         
+
+  System
+    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+
+qwen2.5-coder:7b    dae161e27b0e    4.7 GB    30 hours ago    
+qwen2.5:7b          845dbda0ea48    4.7 GB    30 hours ago    
+
+
+=== qwen2.5-coder:7b
+  Model
+    architecture        qwen2          
+    parameters          7.6B           
+    context length      32768          
+    embedding length    3584           
+    quantization        Q4_K_M         
+    template source     go_template    
+
+  Capabilities
+    completion    
+    tools         
+    insert        
+
+  System
+    You are Qwen, created by Alibaba Cloud. You are a helpful assistant.    
+
+  License
+    Apache License               
+    Version 2.0, January 2004    
+    ...                          
+
+
+qwen2.5-coder:7b    dae161e27b0e    4.7 GB    30 hours ago    
+
+
+ollama version is 0.40.21

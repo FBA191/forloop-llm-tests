@@ -1,0 +1,6 @@
+{
+ "category": "STEP",
+ "line": 23,
+ "original": "for (int k = 2; k < Math.min(Math.sqrt(p) + 1, p - 1); k++) {",
+ "mutated": "for (int k = 2; k < Math.min(Math.sqrt(p) + 1, p - 1); k += 2) {"
+}

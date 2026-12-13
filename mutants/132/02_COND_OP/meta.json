@@ -1,0 +1,6 @@
+{
+ "category": "COND_OP",
+ "line": 19,
+ "original": "for (int i = 0; i < string.length(); i++) {",
+ "mutated": "for (int i = 0; i <= string.length(); i++) {"
+}

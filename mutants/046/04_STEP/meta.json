@@ -1,0 +1,6 @@
+{
+ "category": "STEP",
+ "line": 30,
+ "original": "for (int i = 4; i <= n; i++) {",
+ "mutated": "for (int i = 4; i <= n; i += 2) {"
+}

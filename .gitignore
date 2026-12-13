@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.bak
+*.bak_*
+*.bak_*dec
+README.md.bak_*
+forloop-llm-tests/
+.vscode/

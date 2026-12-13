@@ -1,0 +1,6 @@
+{
+ "category": "BOUND_SHRINK",
+ "line": 17,
+ "original": "for (int i = 2; i < j - 1; i++) {",
+ "mutated": "for (int i = 2; i < j - 2; i++) {"
+}

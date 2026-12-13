@@ -1,0 +1,14 @@
+0 576
+50 576
+100 576
+150 576
+200 576
+250 576
+300 576
+350 576
+400 576
+450 576
+500 576
+550 576
+correct : Counter({'PASS': 163, 'COMPILE_ERROR': 1})
+mutants : Counter({'FAIL': 306, 'PASS': 104, 'TIMEOUT': 2})

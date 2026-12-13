@@ -1,0 +1,6 @@
+{
+ "category": "BOUND_EXTEND",
+ "line": 17,
+ "original": "for (int i = 0; i < numbers.size() - 1; i++) {",
+ "mutated": "for (int i = 0; i < numbers.size(); i++) {"
+}

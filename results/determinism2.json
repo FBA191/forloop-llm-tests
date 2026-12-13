@@ -1,0 +1,62 @@
+{
+ "qwen2.5:7b|000": {
+  "new_a_eq_new_b": false,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5:7b|009": {
+  "new_a_eq_new_b": false,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5:7b|014": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5:7b|015": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5:7b|005": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5-coder:7b|000": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5-coder:7b|009": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5-coder:7b|014": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5-coder:7b|015": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ },
+ "qwen2.5-coder:7b|005": {
+  "new_a_eq_new_b": true,
+  "new_a_eq_run1": true,
+  "new_a_eq_rep2": true,
+  "run1_eq_rep2": true
+ }
+}

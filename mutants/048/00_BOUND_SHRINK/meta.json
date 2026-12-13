@@ -1,0 +1,6 @@
+{
+ "category": "BOUND_SHRINK",
+ "line": 17,
+ "original": "for (int i = 0; i < text.length(); i++) {",
+ "mutated": "for (int i = 0; i < text.length() - 1; i++) {"
+}

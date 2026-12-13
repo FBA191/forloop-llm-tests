@@ -1,0 +1,6 @@
+{
+ "category": "ACC_INIT",
+ "line": 13,
+ "original": "int largest = 1;",
+ "mutated": "int largest = 0;"
+}

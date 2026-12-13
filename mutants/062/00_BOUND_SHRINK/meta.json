@@ -1,0 +1,6 @@
+{
+ "category": "BOUND_SHRINK",
+ "line": 16,
+ "original": "for (int i = 1; i < xs.size(); i++) {",
+ "mutated": "for (int i = 1; i < xs.size() - 1; i++) {"
+}

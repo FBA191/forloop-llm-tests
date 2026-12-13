@@ -1,0 +1,16 @@
+mutant,verdict,reason
+020/03_START,real fault missed,i starts at 1 so pairs (0,j>=2) are never compared; the first pair is only the initial one
+024/03_START,equivalent,n-1 divides n only when n=2; both versions return 1
+032/05_ACC_INIT,real fault missed (self-referential test),poly(x) shifted by 1 but findZero is checked against the same poly so the reference test cannot see it
+033/02_COND_OP,real fault missed,i<=size reads l.get(size) when size%3==0 and throws; the reference tests in problems/033/Main.java only use lists of length 7 and 8
+039/00_BOUND_SHRINK,equivalent on reachable inputs,differs only for perfect-square composites; the only Fibonacci squares are 1 and 144
+040/04_STEP,real fault missed,outer i steps by 2 so triples starting at an odd index are skipped
+059/02_COND_OP,equivalent under the precondition,j=n matters only when n is prime; the spec assumes n is not prime
+075/00_BOUND_SHRINK,equivalent,smallest divisor of a composite n>=4 is below n-1; n=2 and n=3 give the same answer
+075/06_BOUND_EXTEND,equivalent under the precondition,i=101 gives products above 100 and the spec says a<100
+075/11_BOUND_EXTEND,equivalent under the precondition,same as above
+094/00_BOUND_SHRINK,real fault missed,j<sqrt(i) makes perfect squares such as 4 and 9 look prime
+127/00_BOUND_SHRINK,equivalent,length-1 divides length only when length=2 which is handled earlier
+150/03_START,real fault missed,i starts at 3 so even composites such as 4 return x instead of y
+154/05_BOUND_SHRINK,equivalent,j=l gives the same substring as j=0 because pat=b+b
+154/08_START,equivalent,j=0 gives the same substring as j=l

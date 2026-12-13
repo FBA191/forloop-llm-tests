@@ -1,0 +1,6 @@
+{
+ "category": "BOUND_EXTEND",
+ "line": 32,
+ "original": "for (int k = j; k < 101; k++) {",
+ "mutated": "for (int k = j; k < 102; k++) {"
+}

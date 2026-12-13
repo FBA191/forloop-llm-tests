@@ -1,0 +1,6 @@
+{
+ "category": "START",
+ "line": 21,
+ "original": "for (int i = 0; i < l.size(); i++) {",
+ "mutated": "for (int i = 1; i < l.size(); i++) {"
+}

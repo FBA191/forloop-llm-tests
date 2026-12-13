@@ -1,0 +1,6 @@
+{
+ "category": "ACC_INIT",
+ "line": 24,
+ "original": "int x = 0;",
+ "mutated": "int x = 1;"
+}

@@ -1,0 +1,2332 @@
+{
+ "000": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 8,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 1,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "005": {
+  "status": "ok",
+  "tests": 7,
+  "pass_on_correct": 7,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "009": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "011": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:53: error: unclosed string literal\n        assertEquals(\"101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101010101"
+ },
+ "014": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "015": {
+  "status": "ok",
+  "tests": 5,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "018": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:74: error: method testHowManyTimesSingleCharacterSubstring() is already defined in class SolutionTest\n    public void testHowManyTimesSingleCharacterSubstring() {\n                ^\n1 error"
+ },
+ "020": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "024": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "027": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "031": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "032": {
+  "status": "ok",
+  "tests": 2,
+  "pass_on_correct": 1,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "033": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "036": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "037": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 8,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "038": {
+  "status": "ok",
+  "tests": 2,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "039": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "040": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "10_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "11_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "12_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "13_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "043": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "046": {
+  "status": "ok",
+  "tests": 4,
+  "pass_on_correct": 2,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "048": {
+  "status": "ok",
+  "tests": 7,
+  "pass_on_correct": 7,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "049": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "059": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "060": {
+  "status": "ok",
+  "tests": 3,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "062": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "068": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 10,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "069": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "073": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 1,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "075": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:8: error: illegal character: '`'\n```java\n^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n ^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n  ^\nSolutionTest.java:9: error: class, interface, or enum expected\nimport static org.junit.Assert.*;\n^\nSolutionTest.java:223: error: reached end of file while parsing\n        assertEquals(false, solution.isMultiplyPrime(786432000));\n                                                                 ^\n5 errors"
+ },
+ "080": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:8: error: illegal character: '`'\n```java\n^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n ^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n  ^\nSolutionTest.java:9: error: class, interface, or enum expected\nimport static org.junit.Assert.*;\n^\nSolutionTest.java:477: error: reached end of file while parsing\n        assertTrue(solution.isHappy(\"abcdefghijklmnopqrstuvwxypo\"));\n                                                                    ^\n5 errors"
+ },
+ "082": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "085": {
+  "status": "ok",
+  "tests": 7,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 3,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 2,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "087": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "094": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "096": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 9,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "098": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "100": {
+  "status": "ok",
+  "tests": 5,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "106": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 9,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "10_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 8,
+    "misguided": 0,
+    "detected": true
+   },
+   "11_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "12_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "13_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "14_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   },
+   "15_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 7,
+    "misguided": 0,
+    "detected": true
+   },
+   "16_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 9,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "107": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "109": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 10,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "121": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "126": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "129": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "11_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "12_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "13_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "14_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "130": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "132": {
+  "status": "ok",
+  "tests": 3,
+  "pass_on_correct": 2,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "139": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "140": {
+  "status": "ok",
+  "tests": 1,
+  "pass_on_correct": 0,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "142": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 4,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "143": {
+  "status": "ok",
+  "tests": 8,
+  "pass_on_correct": 4,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "145": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 3,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "147": {
+  "status": "ok",
+  "tests": 3,
+  "pass_on_correct": 1,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "10_ACC_INIT": {
+    "category": "ACC_INIT",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "14_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "15_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "16_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "17_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "18_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "19_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   },
+   "20_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 0,
+    "misguided": 0,
+    "detected": false
+   }
+  }
+ },
+ "150": {
+  "status": "ok",
+  "tests": 10,
+  "pass_on_correct": 10,
+  "mutants": {
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "152": {
+  "status": "ok",
+  "tests": 6,
+  "pass_on_correct": 6,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "154": {
+  "status": "compile_or_run_error_on_correct",
+  "error": "SolutionTest.java:8: error: illegal character: '`'\n```java\n^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n ^\nSolutionTest.java:8: error: illegal character: '`'\n```java\n  ^\nSolutionTest.java:9: error: class, interface, or enum expected\nimport static org.junit.Assert.*;\n^\nSolutionTest.java:355: error: reached end of file while parsing\n        assertTrue(solution.cycpatternCheck(\"testtest\", \"testttes\"));\n                                                                     ^\n5 errors"
+ },
+ "160": {
+  "status": "ok",
+  "tests": 11,
+  "pass_on_correct": 5,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "01_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 2,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   },
+   "05_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "06_BOUND_EXTEND": {
+    "category": "BOUND_EXTEND",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "07_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 5,
+    "misguided": 0,
+    "detected": true
+   },
+   "08_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 3,
+    "misguided": 0,
+    "detected": true
+   },
+   "09_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 1,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ },
+ "163": {
+  "status": "ok",
+  "tests": 9,
+  "pass_on_correct": 8,
+  "mutants": {
+   "00_BOUND_SHRINK": {
+    "category": "BOUND_SHRINK",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "02_COND_OP": {
+    "category": "COND_OP",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "03_START": {
+    "category": "START",
+    "status": "ok",
+    "effective": 6,
+    "misguided": 0,
+    "detected": true
+   },
+   "04_STEP": {
+    "category": "STEP",
+    "status": "ok",
+    "effective": 4,
+    "misguided": 0,
+    "detected": true
+   }
+  }
+ }
+}
