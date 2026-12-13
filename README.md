@@ -31,7 +31,9 @@ Outputs: `results/generated/<model>` (generic), `results/generated/<model>_loop`
 ## Analysis
 - `python scripts/evaluate.py <model_dir>` writes `results/eval_<model_dir>.json` (per-mutant detection).
 - `python scripts/analyze_mcnemar.py [--main] [--tag _rep2]` exact McNemar tests with Holm correction and Wilson 95% intervals, written to `results/analysis_mcnemar*.json`.
-- `python scripts/analyze_sensitivity.py` and `python scripts/compare_replicates.py` write `results/analysis_sensitivity.json` and `results/analysis_replicates.json`.
+- `python scripts/analyze_sensitivity.py` and `python scripts/compare_replicates.py` write `results/analysis_sensitivity.json` and `results/analysis_replicates.json` (extra checks on all 306 valid mutants, not used for the main tables).
+- `python scripts/analyze_problem_level.py [--tag _rep2]` problem-level sign tests and the comparisons restricted to usable suites (main data set, 242 mutants), written to `results/analysis_problem_level*.json`.
+- `python scripts/analyze_strict_ci.py [--tag _rep2]` strict rule (a suite counts only if all its tests pass on the correct code), written to `results/analysis_strict_ci*.json`.
 - `scripts/determinism_check.py` and `scripts/determinism_check2.py` regenerate a few prompts to see whether temperature-0 output repeats; results in `results/determinism.json` and `results/determinism2.json`.
 - Windows helper scripts: `run_full.ps1`, `run_replicate.ps1`, `run_replicate_eval.ps1`, `run_determinism.ps1`.
 

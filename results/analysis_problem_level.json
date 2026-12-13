@@ -1,0 +1,197 @@
+{
+ "n_problems": 55,
+ "n_mutants": 242,
+ "A_compiles_in_both": {
+  "RQ1 general": {
+   "problems": 44,
+   "b_higher": 8,
+   "a_higher": 9,
+   "ties": 27,
+   "p_exact": 1.0,
+   "p_holm_over_4": 1.0
+  },
+  "RQ1 coder": {
+   "problems": 52,
+   "b_higher": 10,
+   "a_higher": 5,
+   "ties": 37,
+   "p_exact": 0.3017578125,
+   "p_holm_over_4": 0.603515625
+  },
+  "RQ2 generic prompt": {
+   "problems": 50,
+   "b_higher": 13,
+   "a_higher": 6,
+   "ties": 31,
+   "p_exact": 0.1670684814453125,
+   "p_holm_over_4": 0.5012054443359375
+  },
+  "RQ2 loop prompt": {
+   "problems": 45,
+   "b_higher": 18,
+   "a_higher": 8,
+   "ties": 19,
+   "p_exact": 0.07551869750022888,
+   "p_holm_over_4": 0.3020747900009155
+  },
+  "RQ3 interaction": {
+   "problems": 41,
+   "coder_more": 15,
+   "general_more": 8,
+   "ties": 18,
+   "p_exact": 0.21003961563110352
+  }
+ },
+ "A2_usable_in_both": {
+  "RQ1 general": {
+   "problems": 25,
+   "b_higher": 4,
+   "a_higher": 2,
+   "ties": 19,
+   "p_exact": 0.6875,
+   "p_holm_over_4": 1.0
+  },
+  "RQ1 coder": {
+   "problems": 45,
+   "b_higher": 4,
+   "a_higher": 5,
+   "ties": 36,
+   "p_exact": 1.0,
+   "p_holm_over_4": 1.0
+  },
+  "RQ2 generic prompt": {
+   "problems": 32,
+   "b_higher": 1,
+   "a_higher": 2,
+   "ties": 29,
+   "p_exact": 1.0,
+   "p_holm_over_4": 1.0
+  },
+  "RQ2 loop prompt": {
+   "problems": 29,
+   "b_higher": 2,
+   "a_higher": 8,
+   "ties": 19,
+   "p_exact": 0.109375,
+   "p_holm_over_4": 0.4375
+  },
+  "RQ3 interaction": {
+   "problems": 19,
+   "coder_more": 2,
+   "general_more": 4,
+   "ties": 13,
+   "p_exact": 0.6875
+  }
+ },
+ "B_unusable_as_zero": {
+  "RQ1 general": {
+   "problems": 55,
+   "b_higher": 10,
+   "a_higher": 13,
+   "ties": 32,
+   "p_exact": 0.6776394844055176,
+   "p_holm_over_4": 0.96136474609375
+  },
+  "RQ1 coder": {
+   "problems": 55,
+   "b_higher": 11,
+   "a_higher": 7,
+   "ties": 37,
+   "p_exact": 0.480682373046875,
+   "p_holm_over_4": 0.96136474609375
+  },
+  "RQ2 generic prompt": {
+   "problems": 55,
+   "b_higher": 16,
+   "a_higher": 6,
+   "ties": 33,
+   "p_exact": 0.052478790283203125,
+   "p_holm_over_4": 0.15743637084960938
+  },
+  "RQ2 loop prompt": {
+   "problems": 55,
+   "b_higher": 26,
+   "a_higher": 10,
+   "ties": 19,
+   "p_exact": 0.011330984183587134,
+   "p_holm_over_4": 0.045323936734348536
+  },
+  "RQ3 interaction": {
+   "problems": 55,
+   "coder_more": 21,
+   "general_more": 12,
+   "ties": 22,
+   "p_exact": 0.16275565745308995
+  }
+ },
+ "mutant_level_restricted": {
+  "A_compiles_in_both": {
+   "RQ1 general": {
+    "problems": 44,
+    "mutants": 189,
+    "only_a": 35,
+    "only_b": 25,
+    "p_exact": 0.2450608330229457,
+    "p_holm_over_4": 0.2450608330229457
+   },
+   "RQ1 coder": {
+    "problems": 52,
+    "mutants": 231,
+    "only_a": 9,
+    "only_b": 36,
+    "p_exact": 6.57466324582856e-05,
+    "p_holm_over_4": 0.0001972398973748568
+   },
+   "RQ2 generic prompt": {
+    "problems": 50,
+    "mutants": 222,
+    "only_a": 25,
+    "only_b": 43,
+    "p_exact": 0.038460053348927506,
+    "p_holm_over_4": 0.07692010669785501
+   },
+   "RQ2 loop prompt": {
+    "problems": 45,
+    "mutants": 194,
+    "only_a": 14,
+    "only_b": 63,
+    "p_exact": 1.414072408794608e-08,
+    "p_holm_over_4": 5.656289635178432e-08
+   }
+  },
+  "A2_usable_in_both": {
+   "RQ1 general": {
+    "problems": 25,
+    "mutants": 112,
+    "only_a": 5,
+    "only_b": 8,
+    "p_exact": 0.5810546875,
+    "p_holm_over_4": 1.0
+   },
+   "RQ1 coder": {
+    "problems": 45,
+    "mutants": 188,
+    "only_a": 9,
+    "only_b": 4,
+    "p_exact": 0.266845703125,
+    "p_holm_over_4": 0.800537109375
+   },
+   "RQ2 generic prompt": {
+    "problems": 32,
+    "mutants": 142,
+    "only_a": 2,
+    "only_b": 4,
+    "p_exact": 0.6875,
+    "p_holm_over_4": 1.0
+   },
+   "RQ2 loop prompt": {
+    "problems": 29,
+    "mutants": 129,
+    "only_a": 14,
+    "only_b": 7,
+    "p_exact": 0.18924713134765625,
+    "p_holm_over_4": 0.756988525390625
+   }
+  }
+ }
+}
