@@ -15,11 +15,13 @@ code and on the faulty code.
 
 Needs: Java 11+, `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` (set `JUNIT_JAR`, `HAMCREST_JAR`), Python 3.
 
-## Dataset status (measured, 29 Nov 2026)
-- 164 problems; 109 contain `for` loops (155 loops); 80 loops have a classic `for (init; cond; update)` header that the injector can mutate.
-- 412 candidate mutants -> **306 valid** (compile and killed by the reference test), 104 survive (dropped, possibly equivalent), 2 time out.
-- Valid mutants by category: STEP 71, START 60, BOUND_EXTEND 59, COND_OP 57, BOUND_SHRINK 49, ACC_INIT 10. Spread over 56 problems.
-- One correct solution (problem 162) fails to compile in this setup and has no loops, so it is unused.
+## Dataset (as used in the report)
+- 164 HumanEval-X Java problems; 109 contain `for` loops (155 loops); 80 loops have a classic `for (init; cond; update)` header that the injector can mutate.
+- 412 candidate mutants -> **306 valid** (compile and killed by the reference test), 104 survive (dropped, possibly equivalent), 2 time out (both in problem 032).
+- `problems_valid.txt` lists the 56 problems with valid mutants. Problem 075 (8 mutants) was removed afterwards, which leaves **298 valid mutants from 55 problems**. Problem 162 does not compile in this setup and has no loops.
+- The 56 COND_OP mutants duplicate bound mutants and are left out of the main analysis, so the main analysis uses **242 mutants**. The analysis over all 298 is a check.
+- Valid mutants by type (before removing 075): STEP 71, START 60, BOUND_EXTEND 59, COND_OP 57, BOUND_SHRINK 49, ACC_INIT 10.
+- `python scripts/analyze_mcnemar.py --main` reproduces the main analysis (242 mutants): kill rates 63.6 / 51.2 / 75.2 / 85.5% for the four conditions in run 1; add `--tag _rep2` for the second run. Without `--main` the script uses all 306 valid mutants.
 
 ## 2x2 design
 Models: `qwen2.5:7b` and `qwen2.5-coder:7b` (Ollama, Q4_K_M, temperature 0). Prompts: `generic` and `loop`.
@@ -28,7 +30,7 @@ Outputs: `results/generated/<model>` (generic), `results/generated/<model>_loop`
 
 ## Analysis
 - `python scripts/evaluate.py <model_dir>` writes `results/eval_<model_dir>.json` (per-mutant detection).
-- `python scripts/analyze_mcnemar.py` exact McNemar tests with Holm correction and Wilson 95% intervals, written to `results/analysis_mcnemar.json`.
+- `python scripts/analyze_mcnemar.py [--main] [--tag _rep2]` exact McNemar tests with Holm correction and Wilson 95% intervals, written to `results/analysis_mcnemar*.json`.
 - `python scripts/analyze_sensitivity.py` and `python scripts/compare_replicates.py` write `results/analysis_sensitivity.json` and `results/analysis_replicates.json`.
 - `scripts/determinism_check.py` and `scripts/determinism_check2.py` regenerate a few prompts to see whether temperature-0 output repeats; results in `results/determinism.json` and `results/determinism2.json`.
 - Windows helper scripts: `run_full.ps1`, `run_replicate.ps1`, `run_replicate_eval.ps1`, `run_determinism.ps1`.
