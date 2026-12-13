@@ -24,6 +24,9 @@ def job(item):
     return kind, tag, run(d, tag)
 
 if __name__ == '__main__':
+    sys.path.insert(0, str(root / 'scripts'))
+    from evaluate import check_java   # stops unless java and javac are both version 11 (problem 075 passed this filter under another javac)
+    check_java()
     items = [('correct', p, p.name) for p in sorted((root / 'problems').iterdir())]
     items += [('mutant', m, f'{m.parent.name}/{m.name}') for m in sorted((root / 'mutants').glob('*/*'))]
     res = {}

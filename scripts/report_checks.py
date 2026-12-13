@@ -52,5 +52,7 @@ for rep, tag in ((0, ''), (1, '_rep2')):
             notk[cat[k]] = notk.get(cat[k], 0) + 1
     res['mutants_killed_by_no_condition_by_category'] = notk
     out['run%d' % (rep + 1)] = res
+# generated files identical in run 1 and run 2 (Section 3.5 of the report: 55 / 24 / 53 / 50 of 55)
+out['identical_generated_files_run1_vs_run2'] = {c: sum((R/'generated'/n/f'{p}.md').read_bytes() == (R/'generated'/(n + '_rep2')/f'{p}.md').read_bytes() for p in PIDS) for c, n in C.items()}
 json.dump(out, open(R/'report_checks.json', 'w'), indent=1)
 print(json.dumps(out, indent=1))

@@ -9,7 +9,7 @@ code and on the faulty code.
 1. `python scripts/fetch_data.py` – download HumanEval-X (Java), 164 problems with reference solutions and tests.
 2. `python scripts/prepare_problems.py` – write `problems/<id>/{Solution,Main}.java`.
 3. `python forloop/injector.py` – inject one `for`-loop fault per mutant (BOUND_SHRINK, BOUND_EXTEND, COND_OP, START, STEP, ACC_INIT).
-4. `python forloop/filter_mutants.py` – keep only mutants that compile and are **killed by the benchmark's reference test** (so they are not equivalent).
+4. `python forloop/filter_mutants.py` – keep only mutants that compile and are **killed by the benchmark's reference test** (so they are not equivalent). It stops unless `java` and `javac` are both version 11.
 5. `python scripts/generate.py <model>` – prompt (Zhao/Yang template, JUnit 4, Java 11, temperature 0) via any OpenAI-compatible server (`LLM_BASE_URL`, `LLM_API_KEY`), e.g. Ollama or vLLM.
 6. `python scripts/evaluate.py <model_dir>` – run tests on the correct code and each valid mutant; classify each test as effective / misguided / true-negative / false-positive; a mutant is *detected* if at least one effective test exists.
 
@@ -36,7 +36,7 @@ Outputs: `results/generated/<model>` (generic), `results/generated/<model>_loop`
 - `python scripts/analyze_problem_level.py [--tag _rep2]` problem-level sign tests and the comparisons restricted to usable suites (main data set, 242 mutants), written to `results/analysis_problem_level*.json`.
 - `python scripts/analyze_strict_ci.py [--tag _rep2]` strict rule (a suite counts only if all its tests pass on the correct code), counted over mutants and over problems (sign test per problem, Holm over the four comparisons), written to `results/analysis_strict_ci*.json`.
 - `python scripts/analyze_298_and_decomp.py ["" out.json]` the check with all 298 valid mutants (problem 075 removed) and the decomposition of suites into usable, compile or run error, and compiled without a passing test (Table 7); writes `results/analysis_298_check.json`.
-- `python scripts/report_checks.py` recomputes the counts quoted in the text of the report: tests in compiling suites, suites that pass completely, median test methods and assertions per method in the compiled suites where no test passes, truncated replies, and mutants killed by no condition (7 STEP and 2 START in run 1). Writes `results/report_checks.json`.
+- `python scripts/report_checks.py` recomputes the counts quoted in the text of the report: tests in compiling suites, suites that pass completely, median test methods and assertions per method in the compiled suites where no test passes, truncated replies, mutants killed by no condition (7 STEP and 2 START in run 1), and the number of generated files that are identical in run 1 and run 2 (55 / 24 / 53 / 50 of 55). Writes `results/report_checks.json`.
 - `scripts/determinism_check.py` and `scripts/determinism_check2.py` regenerate a few prompts to see whether temperature-0 output repeats; results in `results/determinism.json` and `results/determinism2.json`.
 - Windows helper scripts: `run_full.ps1`, `run_replicate.ps1`, `run_replicate_eval.ps1`, `run_determinism.ps1`.
 

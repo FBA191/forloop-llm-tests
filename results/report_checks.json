@@ -105,5 +105,11 @@
    "STEP": 8,
    "START": 2
   }
+ },
+ "identical_generated_files_run1_vs_run2": {
+  "C1": 55,
+  "C2": 24,
+  "C3": 53,
+  "C4": 50
  }
 }
