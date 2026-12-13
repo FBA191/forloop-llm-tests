@@ -1,5 +1,5 @@
 """Sensitivity analyses for the 2x2 design (stdlib only).
-S1: only units whose problem compiled and passed on correct code in BOTH compared runs (validity removed from the contrast).
+S1: only units whose problem compiled and ran on the correct code (status ok) in BOTH compared runs (validity removed from the contrast).
 S2: problem-level: per problem kill rate over its valid mutants, paired exact sign test over problems valid in both runs.
 S3: per-mutant-type kill rates for each run (all valid mutants; invalid-problem units count as not killed).
 Writes results/analysis_sensitivity.json."""
