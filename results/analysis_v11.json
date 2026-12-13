@@ -1,0 +1,1726 @@
+{
+ "excl075_run1": {
+  "n_mutants": 298,
+  "n_problems": 55,
+  "run_error_units": 0,
+  "decomp": {
+   "gen": {
+    "usable": 36,
+    "err": 4,
+    "nopass": 15
+   },
+   "genL": {
+    "usable": 31,
+    "err": 8,
+    "nopass": 16
+   },
+   "cod": {
+    "usable": 47,
+    "err": 1,
+    "nopass": 7
+   },
+   "codL": {
+    "usable": 53,
+    "err": 2,
+    "nopass": 0
+   }
+  },
+  "kill": {
+   "gen": 196,
+   "genL": 154,
+   "cod": 229,
+   "codL": 260
+  },
+  "mutant_level": {
+   "RQ1 general: loop vs generic": {
+    "n": 298,
+    "ka": 196,
+    "kb": 154,
+    "ra": 0.6577181208053692,
+    "rb": 0.5167785234899329,
+    "only_a": 79,
+    "only_b": 37,
+    "p": 0.00012034422931947828,
+    "cia": [
+     0.6021455104119477,
+     0.7092761094045388
+    ],
+    "cib": [
+     0.4601888858335106,
+     0.5729410737214349
+    ],
+    "holm": 0.00036103268795843486
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 298,
+    "ka": 229,
+    "kb": 260,
+    "ra": 0.7684563758389261,
+    "rb": 0.87248322147651,
+    "only_a": 17,
+    "only_b": 48,
+    "p": 0.00015210657584807544,
+    "cia": [
+     0.7173297150859997,
+     0.8127496377931261
+    ],
+    "cib": [
+     0.829815580670522,
+     0.9056695214492653
+    ],
+    "holm": 0.00036103268795843486
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 298,
+    "ka": 196,
+    "kb": 229,
+    "ra": 0.6577181208053692,
+    "rb": 0.7684563758389261,
+    "only_a": 31,
+    "only_b": 64,
+    "p": 0.0009246444117719318,
+    "cia": [
+     0.6021455104119477,
+     0.7092761094045388
+    ],
+    "cib": [
+     0.7173297150859997,
+     0.8127496377931261
+    ],
+    "holm": 0.0009246444117719318
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 298,
+    "ka": 154,
+    "kb": 260,
+    "ra": 0.5167785234899329,
+    "rb": 0.87248322147651,
+    "only_a": 23,
+    "only_b": 129,
+    "p": 4.330228320328421e-19,
+    "cia": [
+     0.4601888858335106,
+     0.5729410737214349
+    ],
+    "cib": [
+     0.829815580670522,
+     0.9056695214492653
+    ],
+    "holm": 1.7320913281313683e-18
+   }
+  },
+  "no_cond_op": {
+   "RQ1 general: loop vs generic": {
+    "n": 242,
+    "ka": 154,
+    "kb": 124,
+    "ra": 0.6363636363636364,
+    "rb": 0.512396694214876,
+    "only_a": 62,
+    "only_b": 32,
+    "p": 0.0025873089569213087,
+    "cia": [
+     0.5740617765468916,
+     0.694403772001442
+    ],
+    "cib": [
+     0.4497192487936354,
+     0.5746867101653039
+    ],
+    "holm": 0.00406228074832546
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 242,
+    "ka": 182,
+    "kb": 207,
+    "ra": 0.7520661157024794,
+    "rb": 0.8553719008264463,
+    "only_a": 15,
+    "only_b": 40,
+    "p": 0.0010158471941252856,
+    "cia": [
+     0.694004791601673,
+     0.8022497072300953
+    ],
+    "cib": [
+     0.8055019026560677,
+     0.8941355875001957
+    ],
+    "holm": 0.0030475415823758567
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 242,
+    "ka": 154,
+    "kb": 182,
+    "ra": 0.6363636363636364,
+    "rb": 0.7520661157024794,
+    "only_a": 25,
+    "only_b": 53,
+    "p": 0.00203114037416273,
+    "cia": [
+     0.5740617765468916,
+     0.694403772001442
+    ],
+    "cib": [
+     0.694004791601673,
+     0.8022497072300953
+    ],
+    "holm": 0.00406228074832546
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 242,
+    "ka": 124,
+    "kb": 207,
+    "ra": 0.512396694214876,
+    "rb": 0.8553719008264463,
+    "only_a": 20,
+    "only_b": 103,
+    "p": 1.1701818604131551e-14,
+    "cia": [
+     0.4497192487936354,
+     0.5746867101653039
+    ],
+    "cib": [
+     0.8055019026560677,
+     0.8941355875001957
+    ],
+    "holm": 4.6807274416526203e-14
+   }
+  },
+  "n_no_cond_op": 242,
+  "rq3_mutant": {
+   "coder_more": 121,
+   "general_more": 46,
+   "p": 5.735034481380394e-09
+  },
+  "S1_usable": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "units": 139,
+    "ra": 0.8848920863309353,
+    "rb": 0.8992805755395683,
+    "only_a": 6,
+    "only_b": 8,
+    "p": 0.79052734375,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "units": 233,
+    "ra": 0.9484978540772532,
+    "rb": 0.927038626609442,
+    "only_a": 9,
+    "only_b": 4,
+    "p": 0.266845703125,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "units": 178,
+    "ra": 0.9382022471910112,
+    "rb": 0.949438202247191,
+    "only_a": 2,
+    "only_b": 4,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "units": 159,
+    "ra": 0.9182389937106918,
+    "rb": 0.8805031446540881,
+    "only_a": 15,
+    "only_b": 9,
+    "p": 0.30745625495910645,
+    "holm": 1.0
+   }
+  },
+  "S1_compiled": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "units": 233,
+    "ra": 0.6952789699570815,
+    "rb": 0.6223175965665236,
+    "only_a": 45,
+    "only_b": 28,
+    "p": 0.060370037339928545,
+    "holm": 0.0704828803574949
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 52,
+    "units": 284,
+    "ra": 0.778169014084507,
+    "rb": 0.897887323943662,
+    "only_a": 9,
+    "only_b": 43,
+    "p": 2.0377698612961126e-06,
+    "holm": 6.113309583888338e-06
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "units": 274,
+    "ra": 0.7153284671532847,
+    "rb": 0.7883211678832117,
+    "only_a": 31,
+    "only_b": 51,
+    "p": 0.03524144017874745,
+    "holm": 0.0704828803574949
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 45,
+    "units": 238,
+    "ra": 0.6134453781512605,
+    "rb": 0.8823529411764706,
+    "only_a": 15,
+    "only_b": 79,
+    "p": 1.1505439371930658e-11,
+    "holm": 4.602175748772263e-11
+   }
+  },
+  "S2_usable_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "b_higher": 4,
+    "a_higher": 2,
+    "ties": 19,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "b_higher": 4,
+    "a_higher": 5,
+    "ties": 36,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "b_higher": 1,
+    "a_higher": 2,
+    "ties": 29,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "b_higher": 2,
+    "a_higher": 8,
+    "ties": 19,
+    "p": 0.109375,
+    "holm": 0.4375
+   }
+  },
+  "S2_compiled_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "b_higher": 8,
+    "a_higher": 9,
+    "ties": 27,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 52,
+    "b_higher": 10,
+    "a_higher": 5,
+    "ties": 37,
+    "p": 0.3017578125,
+    "holm": 0.603515625
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "b_higher": 13,
+    "a_higher": 6,
+    "ties": 31,
+    "p": 0.1670684814453125,
+    "holm": 0.5012054443359375
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 45,
+    "b_higher": 18,
+    "a_higher": 8,
+    "ties": 19,
+    "p": 0.07551869750022888,
+    "holm": 0.3020747900009155
+   }
+  },
+  "P_all_invalid0": {
+   "RQ1 general: loop vs generic": {
+    "problems": 55,
+    "b_higher": 10,
+    "a_higher": 13,
+    "ties": 32,
+    "p": 0.6776394844055176,
+    "holm": 0.96136474609375
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 55,
+    "b_higher": 11,
+    "a_higher": 7,
+    "ties": 37,
+    "p": 0.480682373046875,
+    "holm": 0.96136474609375
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 55,
+    "b_higher": 16,
+    "a_higher": 6,
+    "ties": 33,
+    "p": 0.052478790283203125,
+    "holm": 0.15743637084960938
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 55,
+    "b_higher": 26,
+    "a_higher": 10,
+    "ties": 19,
+    "p": 0.011330984183587134,
+    "holm": 0.045323936734348536
+   }
+  },
+  "rq3_problem": {
+   "pos": 21,
+   "neg": 12,
+   "ties": 22,
+   "p": 0.16275565745308995
+  },
+  "by_type": {
+   "ACC_INIT": {
+    "n": 10,
+    "gen": 6,
+    "genL": 5,
+    "cod": 8,
+    "codL": 10
+   },
+   "BOUND_EXTEND": {
+    "n": 58,
+    "gen": 42,
+    "genL": 32,
+    "cod": 47,
+    "codL": 54
+   },
+   "BOUND_SHRINK": {
+    "n": 49,
+    "gen": 30,
+    "genL": 25,
+    "cod": 37,
+    "codL": 42
+   },
+   "COND_OP": {
+    "n": 56,
+    "gen": 42,
+    "genL": 30,
+    "cod": 47,
+    "codL": 53
+   },
+   "START": {
+    "n": 57,
+    "gen": 39,
+    "genL": 32,
+    "cod": 43,
+    "codL": 50
+   },
+   "STEP": {
+    "n": 68,
+    "gen": 37,
+    "genL": 30,
+    "cod": 47,
+    "codL": 51
+   }
+  }
+ },
+ "excl075_run2": {
+  "n_mutants": 298,
+  "n_problems": 55,
+  "run_error_units": 0,
+  "decomp": {
+   "gen": {
+    "usable": 36,
+    "err": 4,
+    "nopass": 15
+   },
+   "genL": {
+    "usable": 32,
+    "err": 8,
+    "nopass": 15
+   },
+   "cod": {
+    "usable": 47,
+    "err": 1,
+    "nopass": 7
+   },
+   "codL": {
+    "usable": 52,
+    "err": 3,
+    "nopass": 0
+   }
+  },
+  "kill": {
+   "gen": 196,
+   "genL": 166,
+   "cod": 229,
+   "codL": 251
+  },
+  "mutant_level": {
+   "RQ1 general: loop vs generic": {
+    "n": 298,
+    "ka": 196,
+    "kb": 166,
+    "ra": 0.6577181208053692,
+    "rb": 0.5570469798657718,
+    "only_a": 71,
+    "only_b": 41,
+    "p": 0.005890172980413253,
+    "cia": [
+     0.6021455104119477,
+     0.7092761094045388
+    ],
+    "cib": [
+     0.500277112841041,
+     0.6123647496457731
+    ],
+    "holm": 0.00912306549281644
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 298,
+    "ka": 229,
+    "kb": 251,
+    "ra": 0.7684563758389261,
+    "rb": 0.8422818791946308,
+    "only_a": 17,
+    "only_b": 39,
+    "p": 0.00456153274640822,
+    "cia": [
+     0.7173297150859997,
+     0.8127496377931261
+    ],
+    "cib": [
+     0.7965770823818745,
+     0.879274092539011
+    ],
+    "holm": 0.00912306549281644
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 298,
+    "ka": 196,
+    "kb": 229,
+    "ra": 0.6577181208053692,
+    "rb": 0.7684563758389261,
+    "only_a": 31,
+    "only_b": 64,
+    "p": 0.0009246444117719318,
+    "cia": [
+     0.6021455104119477,
+     0.7092761094045388
+    ],
+    "cib": [
+     0.7173297150859997,
+     0.8127496377931261
+    ],
+    "holm": 0.0027739332353157956
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 298,
+    "ka": 166,
+    "kb": 251,
+    "ra": 0.5570469798657718,
+    "rb": 0.8422818791946308,
+    "only_a": 25,
+    "only_b": 110,
+    "p": 6.447032586619018e-14,
+    "cia": [
+     0.500277112841041,
+     0.6123647496457731
+    ],
+    "cib": [
+     0.7965770823818745,
+     0.879274092539011
+    ],
+    "holm": 2.578813034647607e-13
+   }
+  },
+  "no_cond_op": {
+   "RQ1 general: loop vs generic": {
+    "n": 242,
+    "ka": 154,
+    "kb": 132,
+    "ra": 0.6363636363636364,
+    "rb": 0.5454545454545454,
+    "only_a": 56,
+    "only_b": 34,
+    "p": 0.02630166513112228,
+    "cia": [
+     0.5740617765468916,
+     0.694403772001442
+    ],
+    "cib": [
+     0.48249637285610747,
+     0.6069921433266704
+    ],
+    "holm": 0.026566563124490017
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 242,
+    "ka": 182,
+    "kb": 200,
+    "ra": 0.7520661157024794,
+    "rb": 0.8264462809917356,
+    "only_a": 15,
+    "only_b": 33,
+    "p": 0.013283281562245008,
+    "cia": [
+     0.694004791601673,
+     0.8022497072300953
+    ],
+    "cib": [
+     0.7737284349296786,
+     0.868961817655726
+    ],
+    "holm": 0.026566563124490017
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 242,
+    "ka": 154,
+    "kb": 182,
+    "ra": 0.6363636363636364,
+    "rb": 0.7520661157024794,
+    "only_a": 25,
+    "only_b": 53,
+    "p": 0.00203114037416273,
+    "cia": [
+     0.5740617765468916,
+     0.694403772001442
+    ],
+    "cib": [
+     0.694004791601673,
+     0.8022497072300953
+    ],
+    "holm": 0.0060934211224881905
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 242,
+    "ka": 132,
+    "kb": 200,
+    "ra": 0.5454545454545454,
+    "rb": 0.8264462809917356,
+    "only_a": 20,
+    "only_b": 88,
+    "p": 2.3222098297326024e-11,
+    "cia": [
+     0.48249637285610747,
+     0.6069921433266704
+    ],
+    "cib": [
+     0.7737284349296786,
+     0.868961817655726
+    ],
+    "holm": 9.28883931893041e-11
+   }
+  },
+  "n_no_cond_op": 242,
+  "rq3_mutant": {
+   "coder_more": 101,
+   "general_more": 51,
+   "p": 6.125036446267289e-05
+  },
+  "S1_usable": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "units": 145,
+    "ra": 0.896551724137931,
+    "rb": 0.903448275862069,
+    "only_a": 5,
+    "only_b": 6,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "units": 233,
+    "ra": 0.9484978540772532,
+    "rb": 0.927038626609442,
+    "only_a": 9,
+    "only_b": 4,
+    "p": 0.266845703125,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "units": 178,
+    "ra": 0.9382022471910112,
+    "rb": 0.949438202247191,
+    "only_a": 2,
+    "only_b": 4,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "units": 163,
+    "ra": 0.9079754601226994,
+    "rb": 0.9141104294478528,
+    "only_a": 7,
+    "only_b": 8,
+    "p": 1.0,
+    "holm": 1.0
+   }
+  },
+  "S1_compiled": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "units": 241,
+    "ra": 0.6887966804979253,
+    "rb": 0.6514522821576764,
+    "only_a": 41,
+    "only_b": 32,
+    "p": 0.3491818381705883,
+    "holm": 0.3491818381705883
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 51,
+    "units": 274,
+    "ra": 0.8065693430656934,
+    "rb": 0.8978102189781022,
+    "only_a": 9,
+    "only_b": 34,
+    "p": 0.00017015517460094998,
+    "holm": 0.0005104655238028499
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "units": 274,
+    "ra": 0.7153284671532847,
+    "rb": 0.7883211678832117,
+    "only_a": 31,
+    "only_b": 51,
+    "p": 0.03524144017874745,
+    "holm": 0.0704828803574949
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 44,
+    "units": 236,
+    "ra": 0.6271186440677966,
+    "rb": 0.885593220338983,
+    "only_a": 7,
+    "only_b": 68,
+    "p": 1.1671767873150363e-13,
+    "holm": 4.668707149260145e-13
+   }
+  },
+  "S2_usable_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "b_higher": 2,
+    "a_higher": 2,
+    "ties": 21,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "b_higher": 4,
+    "a_higher": 5,
+    "ties": 36,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "b_higher": 1,
+    "a_higher": 2,
+    "ties": 29,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "b_higher": 5,
+    "a_higher": 3,
+    "ties": 21,
+    "p": 0.7265625,
+    "holm": 1.0
+   }
+  },
+  "S2_compiled_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "b_higher": 7,
+    "a_higher": 9,
+    "ties": 28,
+    "p": 0.803619384765625,
+    "holm": 0.847900390625
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 51,
+    "b_higher": 9,
+    "a_higher": 5,
+    "ties": 37,
+    "p": 0.4239501953125,
+    "holm": 0.847900390625
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "b_higher": 13,
+    "a_higher": 6,
+    "ties": 31,
+    "p": 0.1670684814453125,
+    "holm": 0.5012054443359375
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 44,
+    "b_higher": 20,
+    "a_higher": 3,
+    "ties": 21,
+    "p": 0.00048828125,
+    "holm": 0.001953125
+   }
+  },
+  "P_all_invalid0": {
+   "RQ1 general: loop vs generic": {
+    "problems": 55,
+    "b_higher": 9,
+    "a_higher": 13,
+    "ties": 33,
+    "p": 0.5234670639038086,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 55,
+    "b_higher": 10,
+    "a_higher": 7,
+    "ties": 38,
+    "p": 0.629058837890625,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 55,
+    "b_higher": 16,
+    "a_higher": 6,
+    "ties": 33,
+    "p": 0.052478790283203125,
+    "holm": 0.15743637084960938
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 55,
+    "b_higher": 28,
+    "a_higher": 6,
+    "ties": 21,
+    "p": 0.00019512558355927467,
+    "holm": 0.0007805023342370987
+   }
+  },
+  "rq3_problem": {
+   "pos": 20,
+   "neg": 12,
+   "ties": 23,
+   "p": 0.21532714972272515
+  },
+  "by_type": {
+   "ACC_INIT": {
+    "n": 10,
+    "gen": 6,
+    "genL": 7,
+    "cod": 8,
+    "codL": 10
+   },
+   "BOUND_EXTEND": {
+    "n": 58,
+    "gen": 42,
+    "genL": 35,
+    "cod": 47,
+    "codL": 52
+   },
+   "BOUND_SHRINK": {
+    "n": 49,
+    "gen": 30,
+    "genL": 26,
+    "cod": 37,
+    "codL": 40
+   },
+   "COND_OP": {
+    "n": 56,
+    "gen": 42,
+    "genL": 34,
+    "cod": 47,
+    "codL": 51
+   },
+   "START": {
+    "n": 57,
+    "gen": 39,
+    "genL": 33,
+    "cod": 43,
+    "codL": 49
+   },
+   "STEP": {
+    "n": 68,
+    "gen": 37,
+    "genL": 31,
+    "cod": 47,
+    "codL": 49
+   }
+  }
+ },
+ "incl075_run1": {
+  "n_mutants": 306,
+  "n_problems": 56,
+  "run_error_units": 0,
+  "decomp": {
+   "gen": {
+    "usable": 36,
+    "err": 5,
+    "nopass": 15
+   },
+   "genL": {
+    "usable": 31,
+    "err": 9,
+    "nopass": 16
+   },
+   "cod": {
+    "usable": 47,
+    "err": 2,
+    "nopass": 7
+   },
+   "codL": {
+    "usable": 53,
+    "err": 3,
+    "nopass": 0
+   }
+  },
+  "kill": {
+   "gen": 196,
+   "genL": 154,
+   "cod": 229,
+   "codL": 260
+  },
+  "mutant_level": {
+   "RQ1 general: loop vs generic": {
+    "n": 306,
+    "ka": 196,
+    "kb": 154,
+    "ra": 0.6405228758169934,
+    "rb": 0.5032679738562091,
+    "only_a": 79,
+    "only_b": 37,
+    "p": 0.00012034422931947828,
+    "cia": [
+     0.5853217003977369,
+     0.6922394792501863
+    ],
+    "cib": [
+     0.4475541445073188,
+     0.558900766647284
+    ],
+    "holm": 0.00036103268795843486
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 306,
+    "ka": 229,
+    "kb": 260,
+    "ra": 0.7483660130718954,
+    "rb": 0.8496732026143791,
+    "only_a": 17,
+    "only_b": 48,
+    "p": 0.00015210657584807544,
+    "cia": [
+     0.6968684934203506,
+     0.7937047543294673
+    ],
+    "cib": [
+     0.8053071111986195,
+     0.8853683823438873
+    ],
+    "holm": 0.00036103268795843486
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 306,
+    "ka": 196,
+    "kb": 229,
+    "ra": 0.6405228758169934,
+    "rb": 0.7483660130718954,
+    "only_a": 31,
+    "only_b": 64,
+    "p": 0.0009246444117719318,
+    "cia": [
+     0.5853217003977369,
+     0.6922394792501863
+    ],
+    "cib": [
+     0.6968684934203506,
+     0.7937047543294673
+    ],
+    "holm": 0.0009246444117719318
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 306,
+    "ka": 154,
+    "kb": 260,
+    "ra": 0.5032679738562091,
+    "rb": 0.8496732026143791,
+    "only_a": 23,
+    "only_b": 129,
+    "p": 4.330228320328421e-19,
+    "cia": [
+     0.4475541445073188,
+     0.558900766647284
+    ],
+    "cib": [
+     0.8053071111986195,
+     0.8853683823438873
+    ],
+    "holm": 1.7320913281313683e-18
+   }
+  },
+  "no_cond_op": {
+   "RQ1 general: loop vs generic": {
+    "n": 249,
+    "ka": 154,
+    "kb": 124,
+    "ra": 0.6184738955823293,
+    "rb": 0.4979919678714859,
+    "only_a": 62,
+    "only_b": 32,
+    "p": 0.0025873089569213087,
+    "cia": [
+     0.5567705330293403,
+     0.6765771439352098
+    ],
+    "cib": [
+     0.43639159834540947,
+     0.55965335628231
+    ],
+    "holm": 0.00406228074832546
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 249,
+    "ka": 182,
+    "kb": 207,
+    "ra": 0.7309236947791165,
+    "rb": 0.8313253012048193,
+    "only_a": 15,
+    "only_b": 40,
+    "p": 0.0010158471941252856,
+    "cia": [
+     0.6726381051807855,
+     0.7821921126314733
+    ],
+    "cib": [
+     0.7798600410423302,
+     0.8727224453839542
+    ],
+    "holm": 0.0030475415823758567
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 249,
+    "ka": 154,
+    "kb": 182,
+    "ra": 0.6184738955823293,
+    "rb": 0.7309236947791165,
+    "only_a": 25,
+    "only_b": 53,
+    "p": 0.00203114037416273,
+    "cia": [
+     0.5567705330293403,
+     0.6765771439352098
+    ],
+    "cib": [
+     0.6726381051807855,
+     0.7821921126314733
+    ],
+    "holm": 0.00406228074832546
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 249,
+    "ka": 124,
+    "kb": 207,
+    "ra": 0.4979919678714859,
+    "rb": 0.8313253012048193,
+    "only_a": 20,
+    "only_b": 103,
+    "p": 1.1701818604131551e-14,
+    "cia": [
+     0.43639159834540947,
+     0.55965335628231
+    ],
+    "cib": [
+     0.7798600410423302,
+     0.8727224453839542
+    ],
+    "holm": 4.6807274416526203e-14
+   }
+  },
+  "n_no_cond_op": 249,
+  "rq3_mutant": {
+   "coder_more": 121,
+   "general_more": 46,
+   "p": 5.735034481380394e-09
+  },
+  "S1_usable": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "units": 139,
+    "ra": 0.8848920863309353,
+    "rb": 0.8992805755395683,
+    "only_a": 6,
+    "only_b": 8,
+    "p": 0.79052734375,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "units": 233,
+    "ra": 0.9484978540772532,
+    "rb": 0.927038626609442,
+    "only_a": 9,
+    "only_b": 4,
+    "p": 0.266845703125,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "units": 178,
+    "ra": 0.9382022471910112,
+    "rb": 0.949438202247191,
+    "only_a": 2,
+    "only_b": 4,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "units": 159,
+    "ra": 0.9182389937106918,
+    "rb": 0.8805031446540881,
+    "only_a": 15,
+    "only_b": 9,
+    "p": 0.30745625495910645,
+    "holm": 1.0
+   }
+  },
+  "S1_compiled": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "units": 233,
+    "ra": 0.6952789699570815,
+    "rb": 0.6223175965665236,
+    "only_a": 45,
+    "only_b": 28,
+    "p": 0.060370037339928545,
+    "holm": 0.0704828803574949
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 52,
+    "units": 284,
+    "ra": 0.778169014084507,
+    "rb": 0.897887323943662,
+    "only_a": 9,
+    "only_b": 43,
+    "p": 2.0377698612961126e-06,
+    "holm": 6.113309583888338e-06
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "units": 274,
+    "ra": 0.7153284671532847,
+    "rb": 0.7883211678832117,
+    "only_a": 31,
+    "only_b": 51,
+    "p": 0.03524144017874745,
+    "holm": 0.0704828803574949
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 45,
+    "units": 238,
+    "ra": 0.6134453781512605,
+    "rb": 0.8823529411764706,
+    "only_a": 15,
+    "only_b": 79,
+    "p": 1.1505439371930658e-11,
+    "holm": 4.602175748772263e-11
+   }
+  },
+  "S2_usable_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "b_higher": 4,
+    "a_higher": 2,
+    "ties": 19,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "b_higher": 4,
+    "a_higher": 5,
+    "ties": 36,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "b_higher": 1,
+    "a_higher": 2,
+    "ties": 29,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "b_higher": 2,
+    "a_higher": 8,
+    "ties": 19,
+    "p": 0.109375,
+    "holm": 0.4375
+   }
+  },
+  "S2_compiled_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "b_higher": 8,
+    "a_higher": 9,
+    "ties": 27,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 52,
+    "b_higher": 10,
+    "a_higher": 5,
+    "ties": 37,
+    "p": 0.3017578125,
+    "holm": 0.603515625
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "b_higher": 13,
+    "a_higher": 6,
+    "ties": 31,
+    "p": 0.1670684814453125,
+    "holm": 0.5012054443359375
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 45,
+    "b_higher": 18,
+    "a_higher": 8,
+    "ties": 19,
+    "p": 0.07551869750022888,
+    "holm": 0.3020747900009155
+   }
+  },
+  "P_all_invalid0": {
+   "RQ1 general: loop vs generic": {
+    "problems": 56,
+    "b_higher": 10,
+    "a_higher": 13,
+    "ties": 33,
+    "p": 0.6776394844055176,
+    "holm": 0.96136474609375
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 56,
+    "b_higher": 11,
+    "a_higher": 7,
+    "ties": 38,
+    "p": 0.480682373046875,
+    "holm": 0.96136474609375
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 56,
+    "b_higher": 16,
+    "a_higher": 6,
+    "ties": 34,
+    "p": 0.052478790283203125,
+    "holm": 0.15743637084960938
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 56,
+    "b_higher": 26,
+    "a_higher": 10,
+    "ties": 20,
+    "p": 0.011330984183587134,
+    "holm": 0.045323936734348536
+   }
+  },
+  "rq3_problem": {
+   "pos": 21,
+   "neg": 12,
+   "ties": 23,
+   "p": 0.16275565745308995
+  },
+  "by_type": {
+   "ACC_INIT": {
+    "n": 10,
+    "gen": 6,
+    "genL": 5,
+    "cod": 8,
+    "codL": 10
+   },
+   "BOUND_EXTEND": {
+    "n": 59,
+    "gen": 42,
+    "genL": 32,
+    "cod": 47,
+    "codL": 54
+   },
+   "BOUND_SHRINK": {
+    "n": 49,
+    "gen": 30,
+    "genL": 25,
+    "cod": 37,
+    "codL": 42
+   },
+   "COND_OP": {
+    "n": 57,
+    "gen": 42,
+    "genL": 30,
+    "cod": 47,
+    "codL": 53
+   },
+   "START": {
+    "n": 60,
+    "gen": 39,
+    "genL": 32,
+    "cod": 43,
+    "codL": 50
+   },
+   "STEP": {
+    "n": 71,
+    "gen": 37,
+    "genL": 30,
+    "cod": 47,
+    "codL": 51
+   }
+  }
+ },
+ "incl075_run2": {
+  "n_mutants": 306,
+  "n_problems": 56,
+  "run_error_units": 0,
+  "decomp": {
+   "gen": {
+    "usable": 36,
+    "err": 5,
+    "nopass": 15
+   },
+   "genL": {
+    "usable": 32,
+    "err": 9,
+    "nopass": 15
+   },
+   "cod": {
+    "usable": 47,
+    "err": 2,
+    "nopass": 7
+   },
+   "codL": {
+    "usable": 52,
+    "err": 4,
+    "nopass": 0
+   }
+  },
+  "kill": {
+   "gen": 196,
+   "genL": 166,
+   "cod": 229,
+   "codL": 251
+  },
+  "mutant_level": {
+   "RQ1 general: loop vs generic": {
+    "n": 306,
+    "ka": 196,
+    "kb": 166,
+    "ra": 0.6405228758169934,
+    "rb": 0.5424836601307189,
+    "only_a": 71,
+    "only_b": 41,
+    "p": 0.005890172980413253,
+    "cia": [
+     0.5853217003977369,
+     0.6922394792501863
+    ],
+    "cib": [
+     0.4864812697670357,
+     0.5974325752428014
+    ],
+    "holm": 0.00912306549281644
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 306,
+    "ka": 229,
+    "kb": 251,
+    "ra": 0.7483660130718954,
+    "rb": 0.8202614379084967,
+    "only_a": 17,
+    "only_b": 39,
+    "p": 0.00456153274640822,
+    "cia": [
+     0.6968684934203506,
+     0.7937047543294673
+    ],
+    "cib": [
+     0.7733520371625305,
+     0.8592292559885505
+    ],
+    "holm": 0.00912306549281644
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 306,
+    "ka": 196,
+    "kb": 229,
+    "ra": 0.6405228758169934,
+    "rb": 0.7483660130718954,
+    "only_a": 31,
+    "only_b": 64,
+    "p": 0.0009246444117719318,
+    "cia": [
+     0.5853217003977369,
+     0.6922394792501863
+    ],
+    "cib": [
+     0.6968684934203506,
+     0.7937047543294673
+    ],
+    "holm": 0.0027739332353157956
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 306,
+    "ka": 166,
+    "kb": 251,
+    "ra": 0.5424836601307189,
+    "rb": 0.8202614379084967,
+    "only_a": 25,
+    "only_b": 110,
+    "p": 6.447032586619018e-14,
+    "cia": [
+     0.4864812697670357,
+     0.5974325752428014
+    ],
+    "cib": [
+     0.7733520371625305,
+     0.8592292559885505
+    ],
+    "holm": 2.578813034647607e-13
+   }
+  },
+  "no_cond_op": {
+   "RQ1 general: loop vs generic": {
+    "n": 249,
+    "ka": 154,
+    "kb": 132,
+    "ra": 0.6184738955823293,
+    "rb": 0.5301204819277109,
+    "only_a": 56,
+    "only_b": 34,
+    "p": 0.02630166513112228,
+    "cia": [
+     0.5567705330293403,
+     0.6765771439352098
+    ],
+    "cib": [
+     0.4681417006343393,
+     0.5911839799498685
+    ],
+    "holm": 0.026566563124490017
+   },
+   "RQ1 coder: loop vs generic": {
+    "n": 249,
+    "ka": 182,
+    "kb": 200,
+    "ra": 0.7309236947791165,
+    "rb": 0.8032128514056225,
+    "only_a": 15,
+    "only_b": 33,
+    "p": 0.013283281562245008,
+    "cia": [
+     0.6726381051807855,
+     0.7821921126314733
+    ],
+    "cib": [
+     0.749384281655658,
+     0.8478275695586992
+    ],
+    "holm": 0.026566563124490017
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "n": 249,
+    "ka": 154,
+    "kb": 182,
+    "ra": 0.6184738955823293,
+    "rb": 0.7309236947791165,
+    "only_a": 25,
+    "only_b": 53,
+    "p": 0.00203114037416273,
+    "cia": [
+     0.5567705330293403,
+     0.6765771439352098
+    ],
+    "cib": [
+     0.6726381051807855,
+     0.7821921126314733
+    ],
+    "holm": 0.0060934211224881905
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "n": 249,
+    "ka": 132,
+    "kb": 200,
+    "ra": 0.5301204819277109,
+    "rb": 0.8032128514056225,
+    "only_a": 20,
+    "only_b": 88,
+    "p": 2.3222098297326024e-11,
+    "cia": [
+     0.4681417006343393,
+     0.5911839799498685
+    ],
+    "cib": [
+     0.749384281655658,
+     0.8478275695586992
+    ],
+    "holm": 9.28883931893041e-11
+   }
+  },
+  "n_no_cond_op": 249,
+  "rq3_mutant": {
+   "coder_more": 101,
+   "general_more": 51,
+   "p": 6.125036446267289e-05
+  },
+  "S1_usable": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "units": 145,
+    "ra": 0.896551724137931,
+    "rb": 0.903448275862069,
+    "only_a": 5,
+    "only_b": 6,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "units": 233,
+    "ra": 0.9484978540772532,
+    "rb": 0.927038626609442,
+    "only_a": 9,
+    "only_b": 4,
+    "p": 0.266845703125,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "units": 178,
+    "ra": 0.9382022471910112,
+    "rb": 0.949438202247191,
+    "only_a": 2,
+    "only_b": 4,
+    "p": 0.6875,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "units": 163,
+    "ra": 0.9079754601226994,
+    "rb": 0.9141104294478528,
+    "only_a": 7,
+    "only_b": 8,
+    "p": 1.0,
+    "holm": 1.0
+   }
+  },
+  "S1_compiled": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "units": 241,
+    "ra": 0.6887966804979253,
+    "rb": 0.6514522821576764,
+    "only_a": 41,
+    "only_b": 32,
+    "p": 0.3491818381705883,
+    "holm": 0.3491818381705883
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 51,
+    "units": 274,
+    "ra": 0.8065693430656934,
+    "rb": 0.8978102189781022,
+    "only_a": 9,
+    "only_b": 34,
+    "p": 0.00017015517460094998,
+    "holm": 0.0005104655238028499
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "units": 274,
+    "ra": 0.7153284671532847,
+    "rb": 0.7883211678832117,
+    "only_a": 31,
+    "only_b": 51,
+    "p": 0.03524144017874745,
+    "holm": 0.0704828803574949
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 44,
+    "units": 236,
+    "ra": 0.6271186440677966,
+    "rb": 0.885593220338983,
+    "only_a": 7,
+    "only_b": 68,
+    "p": 1.1671767873150363e-13,
+    "holm": 4.668707149260145e-13
+   }
+  },
+  "S2_usable_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 25,
+    "b_higher": 2,
+    "a_higher": 2,
+    "ties": 21,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 45,
+    "b_higher": 4,
+    "a_higher": 5,
+    "ties": 36,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 32,
+    "b_higher": 1,
+    "a_higher": 2,
+    "ties": 29,
+    "p": 1.0,
+    "holm": 1.0
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 29,
+    "b_higher": 5,
+    "a_higher": 3,
+    "ties": 21,
+    "p": 0.7265625,
+    "holm": 1.0
+   }
+  },
+  "S2_compiled_both": {
+   "RQ1 general: loop vs generic": {
+    "problems": 44,
+    "b_higher": 7,
+    "a_higher": 9,
+    "ties": 28,
+    "p": 0.803619384765625,
+    "holm": 0.847900390625
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 51,
+    "b_higher": 9,
+    "a_higher": 5,
+    "ties": 37,
+    "p": 0.4239501953125,
+    "holm": 0.847900390625
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 50,
+    "b_higher": 13,
+    "a_higher": 6,
+    "ties": 31,
+    "p": 0.1670684814453125,
+    "holm": 0.5012054443359375
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 44,
+    "b_higher": 20,
+    "a_higher": 3,
+    "ties": 21,
+    "p": 0.00048828125,
+    "holm": 0.001953125
+   }
+  },
+  "P_all_invalid0": {
+   "RQ1 general: loop vs generic": {
+    "problems": 56,
+    "b_higher": 9,
+    "a_higher": 13,
+    "ties": 34,
+    "p": 0.5234670639038086,
+    "holm": 1.0
+   },
+   "RQ1 coder: loop vs generic": {
+    "problems": 56,
+    "b_higher": 10,
+    "a_higher": 7,
+    "ties": 39,
+    "p": 0.629058837890625,
+    "holm": 1.0
+   },
+   "RQ2 generic prompt: coder vs general": {
+    "problems": 56,
+    "b_higher": 16,
+    "a_higher": 6,
+    "ties": 34,
+    "p": 0.052478790283203125,
+    "holm": 0.15743637084960938
+   },
+   "RQ2 loop prompt: coder vs general": {
+    "problems": 56,
+    "b_higher": 28,
+    "a_higher": 6,
+    "ties": 22,
+    "p": 0.00019512558355927467,
+    "holm": 0.0007805023342370987
+   }
+  },
+  "rq3_problem": {
+   "pos": 20,
+   "neg": 12,
+   "ties": 24,
+   "p": 0.21532714972272515
+  },
+  "by_type": {
+   "ACC_INIT": {
+    "n": 10,
+    "gen": 6,
+    "genL": 7,
+    "cod": 8,
+    "codL": 10
+   },
+   "BOUND_EXTEND": {
+    "n": 59,
+    "gen": 42,
+    "genL": 35,
+    "cod": 47,
+    "codL": 52
+   },
+   "BOUND_SHRINK": {
+    "n": 49,
+    "gen": 30,
+    "genL": 26,
+    "cod": 37,
+    "codL": 40
+   },
+   "COND_OP": {
+    "n": 57,
+    "gen": 42,
+    "genL": 34,
+    "cod": 47,
+    "codL": 51
+   },
+   "START": {
+    "n": 60,
+    "gen": 39,
+    "genL": 33,
+    "cod": 43,
+    "codL": 49
+   },
+   "STEP": {
+    "n": 71,
+    "gen": 37,
+    "genL": 31,
+    "cod": 47,
+    "codL": 49
+   }
+  }
+ }
+}

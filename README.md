@@ -13,7 +13,7 @@ code and on the faulty code.
 5. `python scripts/generate.py <model>` – prompt (Zhao/Yang template, JUnit 4, Java 11, temperature 0) via any OpenAI-compatible server (`LLM_BASE_URL`, `LLM_API_KEY`), e.g. Ollama or vLLM.
 6. `python scripts/evaluate.py <model_dir>` – run tests on the correct code and each valid mutant; classify each test as effective / misguided / true-negative / false-positive; a mutant is *detected* if at least one effective test exists.
 
-Needs: Java 11+, `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` (set `JUNIT_JAR`, `HAMCREST_JAR`), Python 3.
+Needs: Java 11 (exactly 11: `scripts/evaluate.py` stops if `java` and `javac` are not both version 11), `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` (set `JUNIT_JAR`, `HAMCREST_JAR`), Python 3.
 
 ## Dataset (as used in the report)
 - 164 HumanEval-X Java problems; 109 contain `for` loops (155 loops); 80 loops have a classic `for (init; cond; update)` header that the injector can mutate.
@@ -31,9 +31,12 @@ Outputs: `results/generated/<model>` (generic), `results/generated/<model>_loop`
 ## Analysis
 - `python scripts/evaluate.py <model_dir>` writes `results/eval_<model_dir>.json` (per-mutant detection).
 - `python scripts/analyze_mcnemar.py [--main] [--tag _rep2]` exact McNemar tests with Holm correction and Wilson 95% intervals, written to `results/analysis_mcnemar*.json`.
-- `python scripts/analyze_sensitivity.py` and `python scripts/compare_replicates.py` write `results/analysis_sensitivity.json` and `results/analysis_replicates.json` (extra checks on all 306 valid mutants, not used for the main tables).
+- `python scripts/analyze_sensitivity.py` writes `results/analysis_sensitivity.json` (extra check on all 306 valid mutants, not used for the main tables).
+- `python scripts/compare_replicates.py [--main]` compares run 1 and run 2 unit by unit. With `--main` it uses the 242 mutants of the main analysis (Table 6 of the report) and writes `results/analysis_replicates_main.json`; without it, all 306 valid mutants and `results/analysis_replicates.json`.
 - `python scripts/analyze_problem_level.py [--tag _rep2]` problem-level sign tests and the comparisons restricted to usable suites (main data set, 242 mutants), written to `results/analysis_problem_level*.json`.
-- `python scripts/analyze_strict_ci.py [--tag _rep2]` strict rule (a suite counts only if all its tests pass on the correct code), written to `results/analysis_strict_ci*.json`.
+- `python scripts/analyze_strict_ci.py [--tag _rep2]` strict rule (a suite counts only if all its tests pass on the correct code), counted over mutants and over problems (sign test per problem, Holm over the four comparisons), written to `results/analysis_strict_ci*.json`.
+- `python scripts/analyze_v11.py ["" out.json]` the check with all 298 valid mutants (problem 075 removed) and the decomposition of suites into usable, compile or run error, and compiled without a passing test; writes `results/analysis_v11.json`. `python scripts/analyze_v9_extra.py` writes the per-contrast tables and the failure decomposition to `results/analysis_v9_extra.json`.
+- `python scripts/report_checks.py` recomputes the counts quoted in the text of the report: tests in compiling suites, suites that pass completely, median assertions per test method in unusable suites, truncated replies, and mutants killed by no condition (7 STEP and 2 START in run 1). Writes `results/report_checks.json`.
 - `scripts/determinism_check.py` and `scripts/determinism_check2.py` regenerate a few prompts to see whether temperature-0 output repeats; results in `results/determinism.json` and `results/determinism2.json`.
 - Windows helper scripts: `run_full.ps1`, `run_replicate.ps1`, `run_replicate_eval.ps1`, `run_determinism.ps1`.
 
