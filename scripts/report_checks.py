@@ -21,8 +21,8 @@ for rep, tag in ((0, ''), (1, '_rep2')):
     res['tests_in_compiling_suites'] = {c: sum(ev[c][p]['tests'] for p in PIDS if ev[c][p]['status'] == 'ok') for c in C}
     res['suites_passing_completely'] = {c: sum(1 for p in PIDS if ev[c][p]['status'] == 'ok' and ev[c][p]['pass_on_correct'] == ev[c][p]['tests'] and ev[c][p]['tests'] > 0) for c in C}
     # compiled suites in which no test passes on the correct code
-    unusable = {c: [p for p in PIDS if ev[c][p]['status'] == 'ok' and ev[c][p]['pass_on_correct'] == 0] for c in C}
-    res['compiled_no_test_passes'] = {c: len(v) for c, v in unusable.items()}
+    nopass = {c: [p for p in PIDS if ev[c][p]['status'] == 'ok' and ev[c][p]['pass_on_correct'] == 0] for c in C}
+    res['compiled_no_test_passes'] = {c: len(v) for c, v in nopass.items()}
     # assertions per test method in those suites (rough count of 'assert' calls per @Test method)
     def per_method(c, p):
         md = (R/'generated'/(C[c] + tag)/f'{p}.md').read_text(encoding='utf-8')
@@ -31,9 +31,10 @@ for rep, tag in ((0, ''), (1, '_rep2')):
         return [len(re.findall(r'\bassert\w*\s*\(', x)) for x in parts]
     med = {}
     for c in C:
-        vals = [statistics.median(per_method(c, p)) for p in unusable[c] if per_method(c, p)]
+        vals = [statistics.median(per_method(c, p)) for p in nopass[c] if per_method(c, p)]
         med[c] = statistics.median(vals) if vals else None
-    res['median_assertions_per_test_method_in_unusable_suites'] = med
+    res['median_assertions_per_test_method_in_compiled_suites_with_no_passing_test'] = med
+    res['median_test_methods_per_suite_in_compiled_suites_with_no_passing_test'] = {c: (statistics.median([len(per_method(c, p)) for p in nopass[c]]) if nopass[c] else None) for c in C}
     # compile or run errors whose reply is cut off: a code fence is opened and never closed
     trunc = {}
     for c in C:

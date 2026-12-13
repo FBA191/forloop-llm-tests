@@ -1,13 +1,13 @@
-"""v11 analysis: all numbers of the report recomputed with problem 075 excluded (its REFERENCE Solution.java does not compile under Java 11),
+"""Check with all 298 valid mutants and failure decomposition: all numbers of the report recomputed with problem 075 excluded (its REFERENCE Solution.java does not compile under Java 11),
 and S1/S2 defined on USABLE suites (compiled AND at least one test passes on the correct code). Reads results/eval_*.json and filter_results.json.
-Writes results/analysis_v11.json (or argv[2]). Optional argv[1]: comma list of mutation categories to drop from the main sample, e.g. COND_OP (duplicates of bound mutants). Variant 'incl075' keeps 075 for comparison."""
+Writes results/analysis_298_check.json (or argv[2]). Optional argv[1]: comma list of mutation categories to drop from the main sample, e.g. COND_OP (duplicates of bound mutants). Variant 'incl075' keeps 075 for comparison."""
 import json, math, pathlib, sys
 root = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(root / 'scripts'))
 from analyze_mcnemar import binom_two_sided as bs, wilson, holm
 R = root / 'results'
 DROP=set(sys.argv[1].split(',')) if len(sys.argv)>1 and sys.argv[1] else set()
-OUT=sys.argv[2] if len(sys.argv)>2 else 'analysis_v11.json'
+OUT=sys.argv[2] if len(sys.argv)>2 else 'analysis_298_check.json'
 C = {'gen':'qwen2.5_7b','genL':'qwen2.5_7b_loop','cod':'qwen2.5-coder_7b','codL':'qwen2.5-coder_7b_loop'}
 PAIRS=[('RQ1 general: loop vs generic','gen','genL'),('RQ1 coder: loop vs generic','cod','codL'),
        ('RQ2 generic prompt: coder vs general','gen','cod'),('RQ2 loop prompt: coder vs general','genL','codL')]
