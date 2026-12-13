@@ -19,7 +19,7 @@ Needs: Java 11+, `junit-4.13.2.jar` and `hamcrest-core-1.3.jar` (set `JUNIT_JAR`
 - 164 HumanEval-X Java problems; 109 contain `for` loops (155 loops); 80 loops have a classic `for (init; cond; update)` header that the injector can mutate.
 - 412 candidate mutants -> **306 valid** (compile and killed by the reference test), 104 survive (dropped, possibly equivalent), 2 time out (both in problem 032).
 - `problems_valid.txt` lists the 56 problems with valid mutants. Problem 075 (8 mutants) was removed afterwards, which leaves **298 valid mutants from 55 problems**. Problem 162 does not compile in this setup and has no loops.
-- The 56 COND_OP mutants duplicate bound mutants and are left out of the main analysis, so the main analysis uses **242 mutants**. The analysis over all 298 is a check.
+- The 56 COND_OP mutants duplicate bound mutants and are left out of the main analysis, so the main analysis uses **242 mutants**. The analysis over all 298 is a check. Main data set by type (242): STEP 68, START 57, BOUND_EXTEND 58, BOUND_SHRINK 49, ACC_INIT 10.
 - Valid mutants by type (before removing 075): STEP 71, START 60, BOUND_EXTEND 59, COND_OP 57, BOUND_SHRINK 49, ACC_INIT 10.
 - `python scripts/analyze_mcnemar.py --main` reproduces the main analysis (242 mutants): kill rates 63.6 / 51.2 / 75.2 / 85.5% for the four conditions in run 1; add `--tag _rep2` for the second run. Without `--main` the script uses all 306 valid mutants.
 
@@ -39,7 +39,7 @@ Outputs: `results/generated/<model>` (generic), `results/generated/<model>_loop`
 
 ## Known limits
 - HumanEval is old and public: models may have memorised it (contamination).
-- Mutants that survive the reference test are discarded without manual check, so the set is biased toward faults a reference test can see.
+- Mutants that survive the reference test are discarded, and only a sample of 15 of the 104 was read by hand (results/excluded_sample15_review.csv: 9 equivalent, 6 real faults missed by the reference test), so the set is biased toward faults a reference test can see.
 - Only single-line classic `for` headers are mutated; for-each loops, multi-line headers and `break`/`continue` faults are not covered.
 - ACC_INIT has only 10 valid mutants, too few for per-category statistics.
 - Temperature 0 does not guarantee identical output from call to call: in `results/determinism2.json`, 2 of 10 prompt pairs differed between two consecutive calls. The second run is therefore a stability check, not an independent sample.

@@ -68,5 +68,39 @@
    "p_exact": 7.387402755493211e-12,
    "p_holm_over_4": 2.2162208266479633e-11
   }
+ },
+ "problem_level": {
+  "RQ1 general": {
+   "problems": 55,
+   "b_higher": 1,
+   "a_higher": 11,
+   "ties": 43,
+   "p_exact": 0.00634765625,
+   "p_holm_over_4": 0.025390625
+  },
+  "RQ1 coder": {
+   "problems": 55,
+   "b_higher": 4,
+   "a_higher": 17,
+   "ties": 34,
+   "p_exact": 0.007197380065917969,
+   "p_holm_over_4": 0.025390625
+  },
+  "RQ2 generic prompt": {
+   "problems": 55,
+   "b_higher": 17,
+   "a_higher": 5,
+   "ties": 33,
+   "p_exact": 0.01690053939819336,
+   "p_holm_over_4": 0.02545166015625
+  },
+  "RQ2 loop prompt": {
+   "problems": 55,
+   "b_higher": 14,
+   "a_higher": 3,
+   "ties": 38,
+   "p_exact": 0.012725830078125,
+   "p_holm_over_4": 0.02545166015625
+  }
  }
 }

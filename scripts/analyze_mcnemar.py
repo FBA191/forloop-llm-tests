@@ -83,6 +83,9 @@ def main():
     for name, (a, b) in contrasts.items():
         r = mcnemar(data[a], data[b], units); res['primary'][name] = r; ps.append(r['p_exact'])
     for (name, r), ph in zip(res['primary'].items(), holm(ps)): r['p_holm_over_4'] = ph
+    # by_type: kill rates per mutant type are descriptive (Table 9 of the report). The p values in this block are NOT used in the report,
+    # because single mutant types have too few mutants for tests.
+    res['by_type_note'] = 'descriptive only; the report does not test single mutant types'
     for name, (a, b) in contrasts.items():
         rows = {c: mcnemar(data[a], data[b], units, only=c) for c in cats}
         for (c, r), ph in zip(rows.items(), holm([r['p_exact'] for r in rows.values()])): r['p_holm_over_types'] = ph

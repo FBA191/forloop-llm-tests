@@ -492,6 +492,7 @@
    }
   }
  },
+ "by_type_note": "descriptive only; the report does not test single mutant types",
  "RQ3_interaction": {
   "coder_gains_more": 96,
   "general_gains_more": 39,
